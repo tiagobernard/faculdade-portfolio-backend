@@ -1,0 +1,95 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+}
+
+h1 {
+    font-size: 1.7em;
+    color: #1F4E79;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: #2E75B6;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #ccddee;
+    padding-bottom: 4px;
+}
+
+.wrapper {
+    max-width: 520px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 34px 38px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.11);
+}
+
+.campo {
+    margin-bottom: 16px;
+}
+
+.campo label {
+    display: block;
+    font-weight: bold;
+    color: #1F4E79;
+    margin-bottom: 4px;
+    font-size: 0.9em;
+}
+
+.input-campo {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+.input-campo:focus {
+    border-color: #2E75B6;
+    outline: none;
+}
+
+.erro {
+    color: #cc0000;
+    font-size: 0.82em;
+    display: block;
+    margin-top: 3px;
+}
+
+.btn-cadastrar {
+    background-color: #1F4E79;
+    color: #fff;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.btn-cadastrar:hover {
+    background-color: #2E75B6;
+}
+
+.lista {
+    margin-top: 28px;
+}
+
+.item-lista {
+    padding: 6px 10px;
+    background-color: #f0f6ff;
+    border-left: 4px solid #2E75B6;
+    margin-bottom: 6px;
+    border-radius: 2px;
+    font-size: 0.96em;
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://java.sun.com/jsf/html">
+
+<h:head>
+    <meta charset="UTF-8" />
+    <title>Formulário de Contato</title>
+    <h:outputStylesheet library="css" name="main.css" />
+</h:head>
+
+<h:body>
+
+    <div class="wrapper">
+        <h1>Fale Conosco</h1>
+        <p class="subtitulo">Preencha o formulário abaixo. Responderemos em até 24h.</p>
+
+        <h:form id="formContato">
+
+            <div class="campo">
+                <h:outputLabel for="nome" value="Nome: " />
+                <h:inputText id="nome"
+                             styleClass="input-campo"
+                             required="true"
+                             requiredMessage="Informe seu nome." />
+                <h:message for="nome" styleClass="erro" />
+            </div>
+
+            <div class="campo">
+                <h:outputLabel for="sobrenome" value="Sobrenome: " />
+                <h:inputText id="sobrenome"
+                             styleClass="input-campo"
+                             required="true"
+                             requiredMessage="Informe seu sobrenome." />
+                <h:message for="sobrenome" styleClass="erro" />
+            </div>
+
+            <div class="campo">
+                <h:outputLabel for="fone" value="Telefone: " />
+                <h:inputText id="fone"
+                             styleClass="input-campo"
+                             required="true"
+                             requiredMessage="Informe seu telefone." />
+                <h:message for="fone" styleClass="erro" />
+            </div>
+
+            <div class="campo">
+                <h:outputLabel for="email" value="E-mail: " />
+                <h:inputText id="email"
+                             styleClass="input-campo"
+                             required="true"
+                             requiredMessage="Informe seu e-mail." />
+                <h:message for="email" styleClass="erro" />
+            </div>
+
+            <div class="campo">
+                <h:outputLabel for="assunto" value="Assunto: " />
+                <h:inputText id="assunto" styleClass="input-campo" />
+            </div>
+
+            <div class="campo">
+                <h:outputLabel for="mensagem" value="Mensagem: " />
+                <h:inputTextarea id="mensagem"
+                                 styleClass="textarea-campo"
+                                 rows="5" cols="40" />
+            </div>
+
+            <div class="campo botao">
+                <h:commandButton value="Enviar"    styleClass="btn-enviar" />
+                <h:commandButton value="Limpar"    styleClass="btn-limpar" immediate="true" />
+            </div>
+
+        </h:form>
+    </div>
+
+</h:body>
+</html>
